@@ -1,4 +1,1 @@
-# Hi there!
-
-## About Me
-- Senior Software Engineer
+# ⚡Senior Software Engineer⚡
